@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Webpage</title>
+</head>
+<body>
+    <h1>Your Name</h1>
+    <h2>Your Course</h2>
+    <h3>About Me</h3>
+    <p>Hello! I am a passionate learner interested in web development and technology.</p>
+
+    <h3>My Hobbies</h3>
+    <ol>
+        <li>Reading</li>
+        <li>Working</li>
+        <li>Traveling</li>
+    </ol>
+
+    <h3>Favorite Websites</h3>
+    <ul>
+        <li><a href="https://loveread.ec/" target="_blank">Online books reading platform</a></li>
+        <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+    </ul>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            margin: 20px;
+            color: #333;
+        }
+        h1, h2, h3 {
+            color: #2a5d84;
+        }
+        ol, ul {
+            padding-left: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        table, th, td {
+            border: 1px solid #b0c4de;
+        }
+        th {
+            background-color: #e3ecf7;
+            color: #2a5d84;
+            padding: 8px;
+        }
+        td {
+            padding: 8px;
+        }
+        img {
+            border-radius: 8px;
+            margin: 10px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        a {
+            margin-right: 10px;
+            color: #2a5d84;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        button {
+            background-color: #2a5d84;
+            color: #fff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+        button:hover {
+            background-color: #18405c;
+        }
+        form {
+            background: #e3ecf7;
+            padding: 16px;
+            border-radius: 8px;
+            max-width: 400px;
+        }
+        label {
+            display: inline-block;
+            width: 120px;
+            margin-bottom: 6px;
+        }
+        input[type="text"], input[type="email"] {
+            padding: 4px;
+            border: 1px solid #b0c4de;
+            border-radius: 4px;
+            width: 60%;
+        }
+        input[type="color"] {
+            border: none;
+            width: 40px;
+            height: 30px;
+            vertical-align: middle;
+        }
+        input[type="submit"] {
+            background-color: #2a5d84;
+            color: #fff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #18405c;
+        }
+    </style>
+    <img src="image.jpg.jpg" alt="Photo with my friends" width="200"><br>
+
+    <a href="https://www.github.com" target="_blank">Visit GitHub</a><br>
+    <a href="https://loveread.ec/book-comments.php?book=21772" target="_blank">Visit my Favorite book</a><br><br>
+
+    <button>Click Me</button>
+
+    <h3>Weekly Class Schedule</h3>
+    <table border="1">
+        <tr>
+            <th>Subject</th>
+            <th>Day</th>
+            <th>Time</th>
+        </tr>
+        <tr>
+            <td>WEB Technologies 1</td>
+            <td>Monday</td>
+            <td>19:00 - 19:50</td>
+        </tr>
+        <tr>
+            <td>WEB Technologies 1</td>
+            <td>Wednesday</td>
+            <td>8:00 - 9:50</td>
+        </tr>
+        <tr>
+            <td>WEB Technologies</td>
+            <td>Friday</td>
+            <td>16:00 - 17:50</td>
+        </tr>
+    </table>
+
+    <h3>Two-Column Layout</h3>
+    <table width="100%">
+        <tr>
+            <td width="30%" valign="top">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Contact</li>
+                </ul>
+            </td>
+            <td width="70%" valign="top">
+                <p>Welcome to my main content area. Here you can find information about me and my interests.</p>
+            </td>
+        </tr>
+    </table>
+
+    <h3>Contact Me</h3>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+        <label for="color">Favorite Color:</label>
+        <input type="color" id="color" name="color"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
